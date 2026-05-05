@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 selection:bg-cyan-500/30 selection:text-cyan-200;
+  }
+}
+
+@layer components {
+  .neon-blue {
+    @apply shadow-[0_0_15px_rgba(34,211,238,0.5)] border-cyan-400/50;
+  }
+  
+  .neon-text-blue {
+    @apply text-cyan-400 drop-shadow-[0_0_8px_rgba(34,211,238,0.8)];
+  }
+
+  .gaming-card {
+    @apply bg-slate-900/50 backdrop-blur-md border border-slate-800 hover:border-cyan-500/50 transition-all duration-300;
+  }
+}
+
+@keyframes pulse-cyan {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
